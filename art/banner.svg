@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 480" width="840" height="480">
+<defs>
+<linearGradient id="bg" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b7f98"/><stop offset=".45" stop-color="#1b3a63"/><stop offset="1" stop-color="#111532"/></linearGradient>
+<radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7be8ff" stop-opacity=".75"/><stop offset="1" stop-color="#7be8ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#c9f1ff"/><stop offset="1" stop-color="#7fb4ff"/></linearGradient>
+<linearGradient id="side" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d5efff" stop-opacity=".5"/><stop offset="1" stop-color="#8fb6ff" stop-opacity=".14"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/></linearGradient>
+<linearGradient id="play" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f8fe0"/><stop offset="1" stop-color="#3a3fb8"/></linearGradient>
+<filter id="sh" x="-40%" y="-40%" width="180%" height="200%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#04081c" flood-opacity=".6"/></filter>
+</defs>
+<rect width="840" height="480" rx="46" fill="url(#bg)"/>
+<g transform="translate(180 -48)"><g id="mark">
+<circle cx="240" cy="215" r="205" fill="url(#sun)"/>
+<g fill="url(#side)" stroke="url(#rim)" stroke-width="4">
+<rect x="62" y="160" width="130" height="150" rx="24"/><rect x="288" y="160" width="130" height="150" rx="24"/></g>
+<g filter="url(#sh)"><rect x="135" y="122" width="210" height="210" rx="38" fill="url(#hero)"/></g>
+<rect x="137" y="124" width="206" height="206" rx="36" fill="none" stroke="#fff" stroke-width="4" opacity=".8"/>
+<path d="M213 181 L213 273 L287 227 Z" fill="url(#play)" stroke="url(#play)" stroke-width="22" stroke-linejoin="round"/>
+<g fill="#dff4ff"><rect x="196" y="366" width="88" height="14" rx="7"/><circle cx="168" cy="373" r="7" opacity=".45"/><circle cx="312" cy="373" r="7" opacity=".45"/></g>
+</g></g>
+<text x="420" y="424" text-anchor="middle" font-family="SF Pro Display,Helvetica,sans-serif" font-weight="600" font-size="44" fill="#f3f6ff">Google TV Preview Manager</text>
+</svg>

@@ -1,0 +1,12 @@
+/protected-signing/
+/build.*/
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+*.apk
+*.idsig
+*.env
+local.properties
+.DS_Store
